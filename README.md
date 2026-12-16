@@ -1,2 +1,5 @@
 # Qt-Academy
-Qt Academy Projects
+Qt Academy Courses
+
+Projects from my Qt Academy Courses. 
+https://academy.qt.io
